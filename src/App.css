@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.logo {
+    font-family: 'Parisienne', cursive;
+    font-size: 1.9rem;
+    
+}
+.input-group-1{
+    border-radius: 8px;
+}
+
+.heading{
+    
+  font-family: "Borel", cursive;
+}
